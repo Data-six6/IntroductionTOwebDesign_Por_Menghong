@@ -1,0 +1,91 @@
+
+.input{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 5px;
+    
+} 
+.basic{
+    border: 5px solid black;
+    padding: 5px;
+}
+#basicIN{
+    width: 99%;
+    height: 30px;
+    border-radius: 5px;
+}
+.icon{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 5px solid black;
+    padding: 5px;
+}
+#large{
+    width: 99%;
+    height: 50px;
+    border-radius: 5px;
+}
+#medium{
+    width: 99%;
+    height: 30px;
+    border-radius: 5px;
+}
+#small{
+    width: 99%;
+    height:20px;
+    border-radius: 5px;
+}
+.style{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border: 5px solid black;
+    padding: 5px;
+
+}
+.first{
+     width: 99%;
+     height: 30px;
+     border-radius:5px;
+}
+.tel{
+    display: flex;
+}
+#Nb1{
+    width: 40px;
+     height: 30px;
+}
+
+.urlIp{
+    display: flex;
+    flex-direction: row;
+}
+.sec{
+    display: flex;
+    flex-grow: 1;
+}
+#Srch{
+     height: auto;
+     flex-grow: 1;
+}
+#url{
+    width:30px;
+    flex-grow: 0;
+}
+#schicon{
+    background-color: rgb(255, 255, 255);
+}
+.last{
+    display: flex;
+    padding-right:200px ;
+}
+#sb{
+   width: 100px;
+   height: auto;
+   background-color: rgb(79, 79, 255);
+   color: aliceblue;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}

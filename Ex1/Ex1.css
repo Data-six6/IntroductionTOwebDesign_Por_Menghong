@@ -1,0 +1,135 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 5px;
+}
+.basicbutton{
+    display: flex;
+    flex-direction: row; 
+    color: aliceblue;
+    justify-content: space-between;
+    padding: 3px;
+    border: 5px solid black;
+}
+#A{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 30px;
+    padding: 5px;
+    border-radius: 10px;
+}
+.primary{
+    background-color: rgb(59, 95, 240);
+    
+    
+}
+.defaule{
+    border: 1px solid black;
+    color: rgb(0, 0, 0);
+}
+.dashed{
+    border: 2px dotted black;
+    color: rgb(0, 0, 0);
+    
+} 
+.text{
+    color: rgb(0, 0, 0);
+
+}
+.link{
+    color: rgb(30, 60, 227);
+}
+.roundedbutton{
+    width:100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border: 5px solid black;
+}
+.row1, .row2{
+    display: flex;
+    gap: 10px;
+
+}
+.search, .search1{
+    background-color: rgb(15, 114, 236);
+    width:30px;
+    height: 30px;
+    font-size: x-large;
+    border-radius: 50%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+#s, .search2{
+    font-size: x-large;
+    border-radius: 10px;
+    display:flex;
+    
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    border:1px solid black ;
+
+}
+.search2{
+    background-color: rgb(15, 114, 236);
+
+}
+#icon{
+    border:1px solid black ;
+    width:30px;
+    height: 30px;
+    font-size: x-large;
+    border-radius: 50%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+
+}
+.blockbutton{
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+    border: 5px solid black;
+    padding: 5px;
+    
+}
+.Pri{
+     background-color: rgb(15, 114, 236);
+    padding: 5px;
+    text-align: center;
+    color:aliceblue;
+}
+.De{
+    border: 1px solid black;
+    padding: 5px;
+    text-align: center;
+}
+.Das{
+    border: 2px dotted black;
+    padding: 5px;
+    text-align: center;
+}
+.disable{
+    background-color: rgb(228, 225, 222);
+    padding: 5px;
+    text-align: center;
+    border: 1px solid rgb(163, 161, 161);
+    color: rgb(171, 174, 176);
+}
+.text{
+    padding: 5px;
+    text-align: center;
+}
+.Link{
+    color: rgb(30, 60, 227);
+    padding: 5px;
+    text-align: center;
+}

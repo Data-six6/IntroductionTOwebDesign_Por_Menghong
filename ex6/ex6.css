@@ -1,0 +1,18 @@
+.container{
+     width:200px;
+     height: 200px;
+     background-color: rgb(126, 127, 128);
+     position: relative;
+     padding: 5px;
+}
+
+.box{
+    width: 50%;
+    position: absolute;
+    top:30px;
+    right: 70%;
+    gap:5px;
+    padding: 5px;
+    height: 50%;
+    background-color: rgb(226, 49, 9);
+}

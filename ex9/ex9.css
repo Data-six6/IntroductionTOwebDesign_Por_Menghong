@@ -1,0 +1,34 @@
+.wrapper{
+    width: 90%;
+    margin: auto;
+    border: 3px solid black;
+    padding: 10px;
+}
+
+.header{
+    background: #d57a7a;
+    padding: 15px;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+
+.scroll-area{
+    height: 50vh;
+    overflow-x: scroll;
+    display: grid;              /* add this */
+    grid-auto-flow: column;   /* scrolls horizontally */
+     /* card width */
+    grid-template-rows: 1fr 1fr;
+    gap: 15px;
+    padding: 15px;
+}
+
+
+.item{
+    display: inline-block;
+    background: #8bd382;
+    width: 150px;
+    height: 150px;
+    margin-right: 10px;
+}

@@ -1,0 +1,21 @@
+.container{
+     width:200px;
+     height: 200px;
+     background-color: rgb(126, 127, 128);
+     position: relative;
+     padding: 5px;
+}
+.box1,.box2,.box3{
+    width: 20px;
+    background-color: aqua;
+    flex-grow: 1;
+}
+.box{
+    position: relative;
+    top:50px;
+    display: flex;
+    gap:5px;
+    padding: 5px;
+    height: 30%;
+    background-color: rgb(226, 49, 9);
+}
